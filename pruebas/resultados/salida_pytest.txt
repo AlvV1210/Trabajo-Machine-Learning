@@ -1,0 +1,90 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/final/TF
+configfile: pytest.ini
+testpaths: pruebas
+plugins: platformdirs-4.13.5, anyio-4.15.1, cov-7.1.0
+collecting ... collected 66 items
+pruebas/test_1_unitarias.py::test_PU01_limpieza_frente1_sin_nulos PASSED [  1%]
+pruebas/test_1_unitarias.py::test_PU02_semana_sin_alerta_no_es_dato_faltante PASSED [  3%]
+pruebas/test_1_unitarias.py::test_PU03_variables_frente1_son_54_y_numericas PASSED [  4%]
+pruebas/test_1_unitarias.py::test_PU04_suma_movil_coincide_con_calculo_manual PASSED [  6%]
+pruebas/test_1_unitarias.py::test_PU05_las_variables_no_miran_el_futuro PASSED [  7%]
+pruebas/test_1_unitarias.py::test_PU06_objetivo_30d_es_la_suma_de_las_4_semanas_siguientes PASSED [  9%]
+pruebas/test_1_unitarias.py::test_PU07_normalizacion_de_clases_y_descarte_de_texto PASSED [ 10%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[jaguar-1-0-1-5-0] PASSED [ 12%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[motosierra-0-0-0-0-3] PASSED [ 13%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[arma_fuego-0-1-0-0-3] PASSED [ 15%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[persona-0-0-0-0-0] PASSED [ 16%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[persona-0-1-0-0-1] PASSED [ 18%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[persona-1-0-0-0-2] PASSED [ 19%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[persona-1-0-1-0-3] PASSED [ 21%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[persona-0-1-0-2-2] PASSED [ 22%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[trampa_caza-0-1-1-0-2] PASSED [ 24%]
+pruebas/test_1_unitarias.py::test_PU08_regla_de_riesgo[cazador-1-0-1-3-3] PASSED [ 25%]
+pruebas/test_1_unitarias.py::test_PU09_variables_frente2_e_imputacion PASSED [ 27%]
+pruebas/test_1_unitarias.py::test_PU10_niveles_de_deforestacion PASSED   [ 28%]
+pruebas/test_1_unitarias.py::test_PU11_sinonimos_de_clases PASSED        [ 30%]
+pruebas/test_1_unitarias.py::test_PU12_coordenadas_a_cuadrante PASSED    [ 31%]
+pruebas/test_1_unitarias.py::test_PU13_semana_nueva_se_agrega_bien PASSED [ 33%]
+pruebas/test_1_unitarias.py::test_PU14_imagen_satelital PASSED           [ 34%]
+pruebas/test_1_unitarias.py::test_PU15_indice_de_cambio_en_los_datos PASSED [ 36%]
+pruebas/test_2_funcionales.py::test_PF01_pronostico_tiene_forma_y_rangos_validos PASSED [ 37%]
+pruebas/test_2_funcionales.py::test_PF02_pronostico_es_reproducible PASSED [ 39%]
+pruebas/test_2_funcionales.py::test_PF03_pronostico_coherente_con_el_territorio PASSED [ 40%]
+pruebas/test_2_funcionales.py::test_PF04_carbono_coherente_con_las_hectareas PASSED [ 42%]
+pruebas/test_2_funcionales.py::test_PF05_casos_de_negocio[jaguar-reserva-10:00-Bajo] PASSED [ 43%]
+pruebas/test_2_funcionales.py::test_PF05_casos_de_negocio[guacamayo-amortiguamiento-22:00-Bajo] PASSED [ 45%]
+pruebas/test_2_funcionales.py::test_PF05_casos_de_negocio[persona-amortiguamiento-10:00-Moderado] PASSED [ 46%]
+pruebas/test_2_funcionales.py::test_PF05_casos_de_negocio[persona-reserva-10:00-Alto] PASSED [ 48%]
+pruebas/test_2_funcionales.py::test_PF05_casos_de_negocio[trampa-amortiguamiento-09:00-Alto] PASSED [ 50%]
+pruebas/test_2_funcionales.py::test_PF05_casos_de_negocio[moto-reserva-23:00-Cr\xedtico] PASSED [ 51%]
+pruebas/test_2_funcionales.py::test_PF05_casos_de_negocio[motosierra-reserva-10:00-Cr\xedtico] PASSED [ 53%]
+pruebas/test_2_funcionales.py::test_PF05_casos_de_negocio[disparo-amortiguamiento-15:00-Cr\xedtico] PASSED [ 54%]
+pruebas/test_2_funcionales.py::test_PF06_la_reincidencia_sube_el_nivel PASSED [ 56%]
+pruebas/test_2_funcionales.py::test_PF07_entradas_invalidas_no_rompen_el_modelo PASSED [ 57%]
+pruebas/test_2_funcionales.py::test_PF12_amenazas_fuera_de_las_zonas_protegidas[motosierra-10:00-Cr\xedtico] PASSED [ 59%]
+pruebas/test_2_funcionales.py::test_PF12_amenazas_fuera_de_las_zonas_protegidas[disparo-10:00-Cr\xedtico] PASSED [ 60%]
+pruebas/test_2_funcionales.py::test_PF12_amenazas_fuera_de_las_zonas_protegidas[cazador-10:00-Moderado] PASSED [ 62%]
+pruebas/test_2_funcionales.py::test_PF12_amenazas_fuera_de_las_zonas_protegidas[moto-23:00-Bajo] PASSED [ 63%]
+pruebas/test_2_funcionales.py::test_PF12_amenazas_fuera_de_las_zonas_protegidas[persona-10:00-Bajo] PASSED [ 65%]
+pruebas/test_2_funcionales.py::test_PF12_amenazas_fuera_de_las_zonas_protegidas[mono-10:00-Bajo] PASSED [ 66%]
+pruebas/test_2_funcionales.py::test_PF08_el_modelo_guardado_reproduce_las_etiquetas_historicas PASSED [ 68%]
+pruebas/test_2_funcionales.py::test_PF09_metricas_frente1_cumplen_las_metas PASSED [ 69%]
+pruebas/test_2_funcionales.py::test_PF10_metricas_frente2_cumplen_las_metas PASSED [ 71%]
+pruebas/test_2_funcionales.py::test_PF11_intervalos_de_confianza_de_las_metricas PASSED [ 72%]
+pruebas/test_3_integracion.py::test_PI01_base_de_datos_inicial PASSED    [ 74%]
+pruebas/test_3_integracion.py::test_PI02_flujo_modulo_ia_a_alerta PASSED [ 75%]
+pruebas/test_3_integracion.py::test_PI03_deteccion_que_no_cumple_el_contrato_se_rechaza PASSED [ 77%]
+pruebas/test_3_integracion.py::test_PI04_carga_de_archivo_de_detecciones PASSED [ 78%]
+pruebas/test_3_integracion.py::test_PI05_semana_nueva_recalcula_el_pronostico PASSED [ 80%]
+pruebas/test_3_integracion.py::test_PI06_cierre_de_alerta_registra_la_verificacion PASSED [ 81%]
+pruebas/test_3_integracion.py::test_PI07_monitoreo_lee_el_estado_del_sistema PASSED [ 83%]
+pruebas/test_3_integracion.py::test_PI08_reporte_satelital_abre_alerta PASSED [ 84%]
+pruebas/test_3_integracion.py::test_PI09_integridad_de_la_base PASSED    [ 86%]
+pruebas/test_3_integracion.py::test_PI10_dashboard_abre_sin_errores PASSED [ 87%]
+pruebas/test_4_no_funcionales.py::test_PN01_pronostico_semanal_en_menos_de_10_s PASSED [ 89%]
+pruebas/test_4_no_funcionales.py::test_PN02_clasificar_1000_detecciones_en_menos_de_5_s PASSED [ 90%]
+pruebas/test_4_no_funcionales.py::test_PN03_bandeja_se_procesa_dentro_del_ciclo_del_dashboard PASSED [ 92%]
+pruebas/test_4_no_funcionales.py::test_PN04_base_de_datos_se_crea_en_menos_de_30_s PASSED [ 93%]
+pruebas/test_4_no_funcionales.py::test_PN05_modelos_portables_y_livianos PASSED [ 95%]
+pruebas/test_4_no_funcionales.py::test_PN06_robustez_ante_fallas_de_sensores PASSED [ 96%]
+pruebas/test_4_no_funcionales.py::test_PN07_comprobacion_de_instalacion PASSED [ 98%]
+pruebas/test_4_no_funcionales.py::test_PN08_reentrenamiento_en_menos_de_3_minutos PASSED [100%]
+---- generated xml file: /home/claude/final/TF/pruebas/resultados/junit.xml ----
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+Name                                   Stmts   Miss  Cover
+----------------------------------------------------------
+codigo/backend/base_datos_comun.py       198     28    86%
+codigo/backend/features.py               147      2    99%
+codigo/backend/grilla_cuadrantes.py      180    180     0%
+codigo/backend/inferencia.py             192     22    89%
+codigo/backend/modulo_ia_simulado.py      37     14    62%
+codigo/backend/monitoreo.py               77      8    90%
+codigo/backend/rutas.py                   16      1    94%
+----------------------------------------------------------
+TOTAL                                    847    255    70%
+Coverage JSON written to file pruebas/resultados/cobertura.json
+============================= 66 passed in 50.52s ==============================
