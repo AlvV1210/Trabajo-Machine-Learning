@@ -327,6 +327,13 @@ def pagina_inicio():
     E = estado(); P = E["P"]; al = E["alertas"]
     st.title("Situación de la Reserva Nacional Tambopata")
     st.caption(f"Información actualizada al {E['corte']:%d/%m/%Y} · pronóstico calculado con la semana del {E['semana'].replace('/', ' al ')}")
+    st.info("**Enfoque: dónde, no cuándo.** El mapa señala los cuadrantes de 5 × 5 km con mayor riesgo de deforestación en los próximos 7 o 30 días para orientar las patrullas; no predice el día ni la hora exactos.")
+    with st.expander("¿Para qué usamos la base de datos y cómo se incorporan los datos?"):
+        st.markdown("""
+**La base SQLite local** conecta la interfaz y los modelos, y conserva detecciones, pronósticos, alertas y validaciones de los guardaparques para que la información siga disponible entre sesiones.
+
+**Los datos se agregan desde _Ingresar datos_:** se pueden registrar detecciones manualmente o subir un CSV/Excel; para deforestación, se carga el conteo semanal por cuadrante. La aplicación valida los registros y los guarda en la base: las detecciones se clasifican y pueden crear alertas, mientras que la semana nueva actualiza el pronóstico por cuadrante. Los archivos se procesan en la instancia de la aplicación; no se envían automáticamente a un servicio externo.
+""")
     n_crit, n_alto = int((P["nivel"] == 3).sum()), int((P["nivel"] == 2).sum())
     pend = al[al["estado"] == "abierta"]
     inc7 = E["eventos"][(E["eventos"]["fecha_hora"] >= E["corte"] - pd.Timedelta(days=7)) & (E["eventos"]["nivel"] >= 2)]
@@ -378,6 +385,7 @@ def pagina_inicio():
 def pagina_mapa():
     E = estado(); P = E["P"]; est = datos_fijos()[4]
     st.title("Mapa de la reserva")
+    st.caption("El Frente 1 estima **en qué cuadrantes** hay riesgo de deforestación en los próximos 7 y 30 días. Su propósito es priorizar dónde verificar, no anticipar una fecha exacta.")
     a, b, c = st.columns([1.5, 1, 1.3])
     capa = a.selectbox("¿Qué desea ver en el mapa?", list(CAPAS))
     dias = b.selectbox("Incursiones a mostrar", ["Últimos 7 días", "Últimos 30 días", "No mostrar"], index=1)
@@ -875,7 +883,8 @@ def pagina_ayuda():
 BIODIVERSITY-GUARD Predict ayuda a decidir **dónde enviar a los guardaparques**. Hace dos cosas:
 
 1. **Anticipa la pérdida de bosque.** Con las alertas satelitales de los últimos meses, el clima y el uso del suelo, calcula para cada cuadrante
-   la probabilidad de que pierda bosque en los próximos 7 y 30 días y cuántas hectáreas están en riesgo.
+   la probabilidad de que pierda bosque en los próximos 7 y 30 días y cuántas hectáreas están en riesgo. El enfoque es identificar **dónde**
+   priorizar; no pronostica el día exacto en que ocurrirá la pérdida.
 2. **Clasifica las incursiones.** Cada detección de las cámaras y sensores (o cada reporte que usted ingrese) recibe un nivel de riesgo según
    qué se detectó, dónde, a qué hora y si se repite en el mismo lugar.""")
     st.subheader("Niveles de atención")
