@@ -1,0 +1,32 @@
+{
+  "fecha": "2026-11-16 11:44",
+  "modo": "prueba",
+  "frente_1": {
+    "puerta": {
+      "7d": {
+        "ROC_AUC": 0.8168744120298809,
+        "Captura_top20": 0.7102549985878992,
+        "Recall": 0.9512893982808023
+      },
+      "30d": {
+        "ROC_AUC": 0.9540811134247922,
+        "Captura_top20": 0.7774659549726889,
+        "Recall": 0.9964061096136568
+      }
+    },
+    "aprobado": true,
+    "semanas": 164,
+    "semanas_nuevas": 0
+  },
+  "frente_2": {
+    "puerta": {
+      "F1_macro": 0.9920867111437651,
+      "Recall_Critico": 0.9956521739130435
+    },
+    "aprobado": true,
+    "historicas": 5277,
+    "recibidas_bd": 30,
+    "correcciones": 0,
+    "acuerdo_modelo_regla": 1.0
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "estabilidad": {
+    "bloques": [
+      {
+        "desde": "2025-06-17",
+        "hasta": "2025-08-05",
+        "ha_reales": 248.64749999999998,
+        "ROC_AUC": 0.9038763750654794,
+        "Recall": 0.2690909090909091,
+        "Precision": 0.8131868131868132,
+        "Captura_top20": 0.9470662592041299
+      },
+      {
+        "desde": "2025-08-12",
+        "hasta": "2025-09-30",
+        "ha_reales": 558.4725000000001,
+        "ROC_AUC": 0.8461149401764375,
+        "Recall": 0.6701846965699209,
+        "Precision": 0.5497835497835498,
+        "Captura_top20": 0.7869520159118232
+      },
+      {
+        "desde": "2025-10-07",
+        "hasta": "2025-11-25",
+        "ha_reales": 868.5224999999999,
+        "ROC_AUC": 0.8933958618461334,
+        "Recall": 0.7328145265888456,
+        "Precision": 0.6815440289505428,
+        "Captura_top20": 0.5620227590689173
+      },
+      {
+        "desde": "2025-12-02",
+        "hasta": "2026-01-20",
+        "ha_reales": 416.8125,
+        "ROC_AUC": 0.8589978318239189,
+        "Recall": 0.7267267267267268,
+        "Precision": 0.6712898751733704,
+        "Captura_top20": 0.7771257946017838
+      },
+      {
+        "desde": "2026-01-27",
+        "hasta": "2026-03-17",
+        "ha_reales": 816.6600000000001,
+        "ROC_AUC": 0.8628310688795252,
+        "Recall": 0.7672413793103449,
+        "Precision": 0.6013513513513513,
+        "Captura_top20": 0.8995345082326484
+      },
+      {
+        "desde": "2026-03-24",
+        "hasta": "2026-05-12",
+        "ha_reales": 1175.535,
+        "ROC_AUC": 0.908605563773833,
+        "Recall": 0.9391025641025641,
+        "Precision": 0.5181255526083113,
+        "Captura_top20": 0.9492618238437935
+      },
+      {
+        "desde": "2026-05-19",
+        "hasta": "2026-07-07",
+        "ha_reales": 477.4275,
+        "ROC_AUC": 0.9377382649661392,
+        "Recall": 0.9898843930635838,
+        "Precision": 0.5582722086389568,
+        "Captura_top20": 0.8253137854047821
+      },
+      {
+        "desde": "2026-07-14",
+        "hasta": "2026-08-18",
+        "ha_reales": 471.195,
+        "ROC_AUC": 0.9693883457679444,
+        "Recall": 0.9933110367892977,
+        "Precision": 0.724390243902439,
+        "Captura_top20": 0.7598638749675088
+      }
+    ],
+    "recall_min": 0.2690909090909091,
+    "recall_max": 0.9933110367892977,
+    "captura_min": 0.5620227590689173,
+    "captura_max": 0.9492618238437935,
+    "auc_min": 0.8461149401764375,
+    "auc_max": 0.9693883457679444
+  },
+  "sesgos_frente1": {
+    "umbral": 0.2699999999999999,
+    "grupos": [
+      {
+        "dimension": "zona",
+        "grupo": "Dentro de la reserva",
+        "casos": 10354,
+        "con_perdida": 1618,
+        "tasa_base": 0.1562681089434035,
+        "Recall": 0.7447466007416563,
+        "Precision": 0.5719031798766018,
+        "ROC_AUC": 0.8875607293407045,
+        "ha_reales": 1961.3025000000002,
+        "ha_no_avisadas_pct": 0.10110245614840137
+      },
+      {
+        "dimension": "zona",
+        "grupo": "Zona de amortiguamiento",
+        "casos": 6572,
+        "con_perdida": 2967,
+        "tasa_base": 0.4514607425441266,
+        "Recall": 0.8365352207617122,
+        "Precision": 0.6341338783852836,
+        "ROC_AUC": 0.8117305150927423,
+        "ha_reales": 3071.9700000000003,
+        "ha_no_avisadas_pct": 0.1629068643248469
+      },
+      {
+        "dimension": "causa",
+        "grupo": "Presión: agropecuaria",
+        "casos": 5270,
+        "con_perdida": 2413,
+        "tasa_base": 0.45787476280834916,
+        "Recall": 0.8271860754247824,
+        "Precision": 0.5919335705812574,
+        "ROC_AUC": 0.769272466938722,
+        "ha_reales": 1770.12,
+        "ha_no_avisadas_pct": 0.26418547895057964
+      },
+      {
+        "dimension": "causa",
+        "grupo": "Presión: minería",
+        "casos": 1798,
+        "con_perdida": 1176,
+        "tasa_base": 0.6540600667408232,
+        "Recall": 0.8758503401360545,
+        "Precision": 0.766939687267312,
+        "ROC_AUC": 0.7959388739418598,
+        "ha_reales": 2346.5925,
+        "ha_no_avisadas_pct": 0.04843086304929382
+      },
+      {
+        "dimension": "causa",
+        "grupo": "Sin presión dominante",
+        "casos": 9796,
+        "con_perdida": 984,
+        "tasa_base": 0.1004491629236423,
+        "Recall": 0.6676829268292683,
+        "Precision": 0.5128805620608899,
+        "ROC_AUC": 0.8573312353073598,
+        "ha_reales": 916.02,
+        "ha_no_avisadas_pct": 0.1278247199842798
+      },
+      {
+        "dimension": "bosque",
+        "grupo": "Bosque de tierra firme",
+        "casos": 11656,
+        "con_perdida": 3272,
+        "tasa_base": 0.28071379547014413,
+        "Recall": 0.8160146699266504,
+        "Precision": 0.6576354679802956,
+        "ROC_AUC": 0.8933901560662759,
+        "ha_reales": 3924.6974999999998,
+        "ha_no_avisadas_pct": 0.15041477718983437
+      },
+      {
+        "dimension": "bosque",
+        "grupo": "Bosque inundable (≥ 30 % del cuadrante)",
+        "casos": 5270,
+        "con_perdida": 1313,
+        "tasa_base": 0.249146110056926,
+        "Recall": 0.7745620715917746,
+        "Precision": 0.5186129525752168,
+        "ROC_AUC": 0.8534522198939437,
+        "ha_reales": 1108.5749999999998,
+        "ha_no_avisadas_pct": 0.09778770042622287
+      },
+      {
+        "dimension": "temporada",
+        "grupo": "Temporada de lluvias (nov–abr)",
+        "casos": 7098,
+        "con_perdida": 2046,
+        "tasa_base": 0.2882502113271344,
+        "Recall": 0.8186705767350929,
+        "Precision": 0.5975740278273278,
+        "ROC_AUC": 0.8646420820727386,
+        "ha_reales": 2344.3650000000002,
+        "ha_no_avisadas_pct": 0.02557728851949248
+      },
+      {
+        "dimension": "temporada",
+        "grupo": "Temporada seca (may–oct)",
+        "casos": 9828,
+        "con_perdida": 2539,
+        "tasa_base": 0.25834350834350833,
+        "Recall": 0.7924379677038204,
+        "Precision": 0.6252330640149161,
+        "ROC_AUC": 0.8943688501900198,
+        "ha_reales": 2688.9075000000003,
+        "ha_no_avisadas_pct": 0.2375593061494305
+      },
+      {
+        "dimension": "clima",
+        "grupo": "Semanas con clima medido",
+        "casos": 11739,
+        "con_perdida": 3392,
+        "tasa_base": 0.28895135871880057,
+        "Recall": 0.8629127358490566,
+        "Precision": 0.6085239085239085,
+        "ROC_AUC": 0.8904654621138314,
+        "ha_reales": 3543.6600000000003,
+        "ha_no_avisadas_pct": 0.03639457510032001
+      },
+      {
+        "dimension": "clima",
+        "grupo": "Semanas sin dato de clima (imputado)",
+        "casos": 5187,
+        "con_perdida": 1193,
+        "tasa_base": 0.22999807210333525,
+        "Recall": 0.6370494551550713,
+        "Precision": 0.6275805119735756,
+        "ROC_AUC": 0.8761335632954881,
+        "ha_reales": 1489.6125,
+        "ha_no_avisadas_pct": 0.38249376935276796
+      },
+      {
+        "dimension": "historial",
+        "grupo": "Cuadrantes con pérdida en el último año",
+        "casos": 9085,
+        "con_perdida": 4180,
+        "tasa_base": 0.4600990643918547,
+        "Recall": 0.8751196172248804,
+        "Precision": 0.6198949330621929,
+        "ROC_AUC": 0.8167904540333318,
+        "ha_reales": 4584.4875,
+        "ha_no_avisadas_pct": 0.05920836298495742
+      },
+      {
+        "dimension": "historial",
+        "grupo": "Focos nuevos (sin pérdida en un año)",
+        "casos": 7841,
+        "con_perdida": 405,
+        "tasa_base": 0.05165157505420227,
+        "Recall": 0.07160493827160494,
+        "Precision": 0.24166666666666667,
+        "ROC_AUC": 0.6773271837374402,
+        "ha_reales": 448.785,
+        "ha_no_avisadas_pct": 0.9521207259600921
+      }
+    ]
+  },
+  "impacto": {
+    "periodo": {
+      "semanas": 65,
+      "desde": "2025-06-17",
+      "hasta": "2026-09-08",
+      "ha_perdidas": 5042.25,
+      "ha_perdidas_anual": 4033.8,
+      "co2_emitido_anual_t": 2054414.34,
+      "biomasa_perdida_anual_t": 1192116.6382978726
+    },
+    "factores": {
+      "t_C_por_ha": 138.9,
+      "t_biomasa_por_ha": 295.53191489361706,
+      "t_CO2_por_ha": 509.3
+    },
+    "escenarios": [
+      {
+        "cuadrantes_por_semana": 10,
+        "pct_territorio": 0.03663003663003663,
+        "cobertura_modelo": 0.3775635876840695,
+        "cobertura_persistencia": 0.15719767960731817,
+        "cobertura_azar": 0.03663003663003663,
+        "cobertura_con_exploracion": 0.3379573472085406,
+        "ha_evitadas_anual_e30": 456.9047999999999,
+        "ha_evitadas_anual_e50": 761.5079999999998,
+        "reduccion_pct_e30": 0.11326907630522086,
+        "reduccion_pct_e50": 0.18878179384203475,
+        "co2_evitado_anual_t_e30": 232701.61463999996,
+        "co2_evitado_anual_t_e50": 387836.02439999994,
+        "reduccion_pct_azar_e50": 0.018315018315018316
+      },
+      {
+        "cuadrantes_por_semana": 20,
+        "pct_territorio": 0.07326007326007326,
+        "cobertura_modelo": 0.5591432396251674,
+        "cobertura_persistencia": 0.25058456046407845,
+        "cobertura_azar": 0.07326007326007326,
+        "cobertura_con_exploracion": 0.5114105883108745,
+        "ha_evitadas_anual_e30": 676.6416000000002,
+        "ha_evitadas_anual_e50": 1127.7360000000003,
+        "reduccion_pct_e30": 0.16774297188755022,
+        "reduccion_pct_e50": 0.2795716198125837,
+        "co2_evitado_anual_t_e30": 344613.56688000006,
+        "co2_evitado_anual_t_e50": 574355.9448000002,
+        "reduccion_pct_azar_e50": 0.03663003663003663
+      },
+      {
+        "cuadrantes_por_semana": 30,
+        "pct_territorio": 0.10989010989010989,
+        "cobertura_modelo": 0.662400713966979,
+        "cobertura_persistencia": 0.30122266845158413,
+        "cobertura_azar": 0.10989010989010989,
+        "cobertura_con_exploracion": 0.6180519669037596,
+        "ha_evitadas_anual_e30": 801.5975999999999,
+        "ha_evitadas_anual_e50": 1335.996,
+        "reduccion_pct_e30": 0.19872021419009367,
+        "reduccion_pct_e50": 0.3312003569834895,
+        "co2_evitado_anual_t_e30": 408253.65768,
+        "co2_evitado_anual_t_e50": 680422.7628,
+        "reduccion_pct_azar_e50": 0.054945054945054944
+      },
+      {
+        "cuadrantes_por_semana": 55,
+        "pct_territorio": 0.20146520146520147,
+        "cobertura_modelo": 0.8158143685854531,
+        "cobertura_persistencia": 0.3441856314145472,
+        "cobertura_azar": 0.20146520146520147,
+        "cobertura_con_exploracion": 0.7752665782002341,
+        "ha_evitadas_anual_e30": 987.2496000000001,
+        "ha_evitadas_anual_e50": 1645.4160000000004,
+        "reduccion_pct_e30": 0.2447443105756359,
+        "reduccion_pct_e50": 0.40790718429272654,
+        "co2_evitado_anual_t_e30": 502806.22128000006,
+        "co2_evitado_anual_t_e50": 838010.3688000002,
+        "reduccion_pct_azar_e50": 0.10073260073260074
+      }
+    ],
+    "ods15": {
+      "registros_fauna": 4647,
+      "especies": {
+        "mono": 1923,
+        "capibara": 960,
+        "snake": 596,
+        "rana": 523,
+        "guacamayo": 425,
+        "lobo_de_rio": 200,
+        "jaguar": 20
+      },
+      "estaciones_con_fauna_frecuente": 58,
+      "estaciones": 58,
+      "incursiones_graves": 499,
+      "graves_en_estaciones_con_fauna_frecuente_pct": 1.0,
+      "amenazas_directas_a_fauna": 120
+    },
+    "focos_nuevos": {
+      "pct_de_eventos": 0.061236623067776455,
+      "pct_de_hectareas": 0.06154395359214635
+    }
+  },
+  "sesgos_frente2": {
+    "grupos": [
+      {
+        "dimension": "sensor",
+        "grupo": "Cámara trampa",
+        "eventos": 3440,
+        "graves": 341,
+        "acierto_nivel": 0.9976744186046511,
+        "graves_detectadas": 1.0,
+        "falsas_alarmas_por_1000": 2.0348837209302326
+      },
+      {
+        "dimension": "sensor",
+        "grupo": "Sensor acústico",
+        "eventos": 1837,
+        "graves": 158,
+        "acierto_nivel": 1.0,
+        "graves_detectadas": 1.0,
+        "falsas_alarmas_por_1000": 0.0
+      },
+      {
+        "dimension": "zona",
+        "grupo": "Dentro de la reserva",
+        "eventos": 3681,
+        "graves": 155,
+        "acierto_nivel": 0.9997283346916599,
+        "graves_detectadas": 1.0,
+        "falsas_alarmas_por_1000": 0.0
+      },
+      {
+        "dimension": "zona",
+        "grupo": "Fuera de las zonas protegidas",
+        "eventos": 379,
+        "graves": 0,
+        "acierto_nivel": 0.9841688654353562,
+        "graves_detectadas": null,
+        "falsas_alarmas_por_1000": 15.831134564643799
+      },
+      {
+        "dimension": "zona",
+        "grupo": "Zona de amortiguamiento",
+        "eventos": 1217,
+        "graves": 344,
+        "acierto_nivel": 0.9991783073130649,
+        "graves_detectadas": 1.0,
+        "falsas_alarmas_por_1000": 0.8216926869350862
+      },
+      {
+        "dimension": "horario",
+        "grupo": "De día",
+        "eventos": 3244,
+        "graves": 209,
+        "acierto_nivel": 0.9981504315659679,
+        "graves_detectadas": 1.0,
+        "falsas_alarmas_por_1000": 1.5413070283600494
+      },
+      {
+        "dimension": "horario",
+        "grupo": "De noche",
+        "eventos": 2033,
+        "graves": 290,
+        "acierto_nivel": 0.9990162321692081,
+        "graves_detectadas": 1.0,
+        "falsas_alarmas_por_1000": 0.9837678307919331
+      },
+      {
+        "dimension": "confianza",
+        "grupo": "Detección con confianza alta",
+        "eventos": 3233,
+        "graves": 296,
+        "acierto_nivel": 0.9984534488091555,
+        "graves_detectadas": 1.0,
+        "falsas_alarmas_por_1000": 1.546551190844417
+      },
+      {
+        "dimension": "confianza",
+        "grupo": "Detección con confianza baja (< 0,75)",
+        "eventos": 2044,
+        "graves": 203,
+        "acierto_nivel": 0.9985322896281801,
+        "graves_detectadas": 1.0,
+        "falsas_alarmas_por_1000": 0.9784735812133072
+      }
+    ],
+    "F1_macro": 0.9926593780020485,
+    "alertas_graves": 499,
+    "graves_solo_presencia_pct": 0.5531062124248497,
+    "graves_solo_presencia": 276,
+    "graves_solo_presencia_en_reserva": 105,
+    "graves_solo_presencia_en_zafra_castana": 39,
+    "graves_con_herramienta_o_arma_pct": 0.4468937875751503
+  },
+  "generado": "2026-11-16 11:43",
+  "segundos": 5.0,
+  "ablacion": {
+    "grupos": {
+      "Historia de pérdida del cuadrante": 18,
+      "Presión en toda la zona": 5,
+      "Clima y calendario (agrometeorología)": 15,
+      "Territorio (uso del suelo, protección)": 16
+    },
+    "resultados": {
+      "Todas las variables": {
+        "n_variables": 54,
+        "ROC_AUC": 0.8953583364474634,
+        "PR_AUC": 0.7697168187473901,
+        "MAE": 1.1222525174689253,
+        "Captura_top20": 0.8151193358056142
+      },
+      "Sin: Historia de pérdida del cuadrante": {
+        "n_variables": 36,
+        "ROC_AUC": 0.8928848320318198,
+        "PR_AUC": 0.7571667297639889,
+        "MAE": 1.1356394216119559,
+        "Captura_top20": 0.8003669079072495
+      },
+      "Sin: Presión en toda la zona": {
+        "n_variables": 49,
+        "ROC_AUC": 0.8800480652614451,
+        "PR_AUC": 0.7493053180038491,
+        "MAE": 1.1101732675466087,
+        "Captura_top20": 0.8181677485011953
+      },
+      "Sin: Clima y calendario (agrometeorología)": {
+        "n_variables": 39,
+        "ROC_AUC": 0.8911990574634985,
+        "PR_AUC": 0.7208794952714365,
+        "MAE": 1.1808679227144099,
+        "Captura_top20": 0.8037384059269217
+      },
+      "Sin: Territorio (uso del suelo, protección)": {
+        "n_variables": 38,
+        "ROC_AUC": 0.8712854908106137,
+        "PR_AUC": 0.7527224348018658,
+        "MAE": 1.1249148766270054,
+        "Captura_top20": 0.8086019325271598
+      },
+      "Solo clima y calendario": {
+        "n_variables": 15,
+        "ROC_AUC": 0.5121848539375049,
+        "PR_AUC": 0.29130858551252503,
+        "MAE": 1.2757260713217586,
+        "Captura_top20": 0.16359012050729246
+      }
+    }
+  }
+}

@@ -1,4 +1,21 @@
-# Datasets locales. No forman parte de la estructura inicial del repositorio.
-dataset diverso foco1/
-dataset diverso foco2/
-datasets finales/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local application state
+.streamlit/secrets.toml
+datos/biodiversity_guard.db
+datos/biodiversity_guard.db-*
+datos/evidencias/
+codigo/ia_models/modelos/historial/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

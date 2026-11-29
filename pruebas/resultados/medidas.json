@@ -1,0 +1,80 @@
+{
+  "spearman_historia_vs_probabilidad": 0.927,
+  "f2_acuerdo_modelo_guardado": 1.0,
+  "f1_30d_captura_top20_periodo_completo": 0.794,
+  "f1_30d_roc_auc": 0.882,
+  "f1_30d_recall": 0.804,
+  "f1_30d_precision": 0.612,
+  "f1_30d_mae": 1.122,
+  "f1_30d_mae_persistencia": 1.425,
+  "f1_30d_rmse": 5.47,
+  "f1_30d_captura_top20": 0.815,
+  "f1_30d_predicciones": 16926,
+  "f2_f1_macro": 0.993,
+  "f2_accuracy": 0.9985,
+  "f2_recall_por_nivel": [
+    0.999,
+    0.976,
+    1.0,
+    0.996
+  ],
+  "f2_precision_por_nivel": [
+    1.0,
+    1.0,
+    0.971,
+    1.0
+  ],
+  "f2_matriz_confusion": [
+    [
+      4649,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      122,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      270,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      228
+    ]
+  ],
+  "f2_eventos": 5277,
+  "f2_criticos_tratados_como_bajo_o_moderado": 0,
+  "f1_30d_roc_auc_ic95": [
+    0.865,
+    0.899
+  ],
+  "f1_30d_recall_ic95": [
+    0.751,
+    0.852
+  ],
+  "f1_30d_captura_ic95": [
+    0.772,
+    0.855
+  ],
+  "crear_base_de_datos_s": 1.35,
+  "procesar_9_detecciones_s": 0.076,
+  "archivo_detecciones_sin_cuadrante": 2,
+  "cargar_semana_y_repronosticar_s": 1.848,
+  "abrir_dashboard_s": 1.176,
+  "pronostico_273_cuadrantes_s": 0.987,
+  "clasificar_1000_detecciones_s": 0.131,
+  "ms_por_deteccion": 0.13,
+  "cargar_los_5_modelos_s": 0.0,
+  "tamano_modelos_mb": 10.16,
+  "f2_estres_10pct_f1": 0.958,
+  "f2_estres_20pct_f1": 0.904,
+  "reentrenar_modo_prueba_s": 17.8
+}
