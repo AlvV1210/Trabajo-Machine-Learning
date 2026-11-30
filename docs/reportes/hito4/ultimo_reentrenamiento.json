@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-16 11:44",
+  "fecha": "2026-11-29 19:03",
   "modo": "prueba",
   "frente_1": {
     "puerta": {
@@ -20,13 +20,13 @@
   },
   "frente_2": {
     "puerta": {
-      "F1_macro": 0.9920867111437651,
-      "Recall_Critico": 0.9956521739130435
+      "F1_macro": 0.9926593780020485,
+      "Recall_Critico": 0.9956331877729258
     },
     "aprobado": true,
     "historicas": 5277,
-    "recibidas_bd": 30,
+    "recibidas_bd": 0,
     "correcciones": 0,
-    "acuerdo_modelo_regla": 1.0
+    "acuerdo_modelo_regla": null
   }
 }

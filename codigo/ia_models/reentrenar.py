@@ -93,7 +93,7 @@ def frente1(probar: bool) -> dict:
         pasa = suf == "7d" or all(puerta[suf][k] >= v for k, v in PUERTA_F1.items())   # la puerta se exige al horizonte de 30 días
         ok &= pasa
         log(f"   {suf}: ROC-AUC {puerta[suf]['ROC_AUC']:.3f} · cobertura {cap:.0%} · avisadas {puerta[suf]['Recall']:.0%}  "
-            + ("✓" if pasa else "✗ no pasa la puerta de calidad"))
+            + ("[OK]" if pasa else "[ERROR] no pasa la puerta de calidad"))
         if ok and not probar:
             finales[tgt] = HurdleRegressor(params, params).fit(D[F], D[tgt])
             finales[tgt].umbral = meta["horizontes"][suf]["umbral"]
@@ -150,7 +150,8 @@ def frente2(probar: bool) -> dict:
     puerta = {"F1_macro": float(f1_score(y, pred, average="macro")),
               "Recall_Critico": float(recall_score(y, pred, labels=[3], average="macro"))}
     ok = all(puerta[k] >= v for k, v in PUERTA_F2.items())
-    log(f"   F1 macro {puerta['F1_macro']:.3f} · críticos detectados {puerta['Recall_Critico']:.0%}  " + ("✓" if ok else "✗ no pasa la puerta de calidad"))
+    log(f"   F1 macro {puerta['F1_macro']:.3f} · críticos detectados {puerta['Recall_Critico']:.0%}  "
+        + ("[OK]" if ok else "[ERROR] no pasa la puerta de calidad"))
     res = {"puerta": puerta, "aprobado": bool(ok), **info}
     if ok and not probar:
         version = nueva_version("frente2_meta.json")

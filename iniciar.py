@@ -29,7 +29,7 @@ ARCHIVOS = ["datos/dataset_frente1_hito1_final.csv", "datos/dataset_frente2_hito
 def revisar() -> bool:
     ok = True
     if sys.version_info < (3, 10):
-        print(f"✗ Se necesita Python 3.10 o superior (tiene {sys.version.split()[0]})."); ok = False
+        print(f"[ERROR] Se necesita Python 3.10 o superior (tiene {sys.version.split()[0]})."); ok = False
     faltan = []
     for modulo, paquete in LIBRERIAS.items():
         try:
@@ -37,16 +37,16 @@ def revisar() -> bool:
         except ImportError:
             faltan.append(paquete)
     if faltan:
-        print("✗ Faltan librerías: " + ", ".join(faltan) + "\n  Instálelas con:  pip install -r requirements.txt"); ok = False
+        print("[ERROR] Faltan librerías: " + ", ".join(faltan) + "\n  Instálelas con:  pip install -r requirements.txt"); ok = False
     else:
-        print("✓ Librerías instaladas")
+        print("[OK] Librerías instaladas")
     perdidos = [a for a in ARCHIVOS if not (ROOT / a).exists()]
     if perdidos:
-        print("✗ Faltan archivos del proyecto:\n   - " + "\n   - ".join(perdidos)
+        print("[ERROR] Faltan archivos del proyecto:\n   - " + "\n   - ".join(perdidos)
               + "\n  Descargue de nuevo el repositorio completo o regenérelos con:\n"
                 "  python codigo/ia_models/modelado_avanzado_hito3.py"); ok = False
     else:
-        print("✓ Datos y modelos entrenados presentes (no hace falta entrenar)")
+        print("[OK] Datos y modelos entrenados presentes (no hace falta entrenar)")
     if not ok:
         return False
     sys.path.insert(0, str(H3))
@@ -54,15 +54,15 @@ def revisar() -> bool:
     import inferencia as inf
 
     pron = inf.pronosticar_frente1()
-    print(f"✓ Modelo de deforestación operativo: {len(pron)} cuadrantes pronosticados, "
+    print(f"[OK] Modelo de deforestación operativo: {len(pron)} cuadrantes pronosticados, "
           f"{pron['ha_esperadas_30d'].sum():.0f} ha en riesgo a 30 días")
     import pandas as pd
     prueba = inf.clasificar_detecciones(pd.DataFrame([{"clase": "motosierra", "latitud": -12.95, "longitud": -69.30,
                                                        "fecha_hora": "2026-09-21 10:00"}]))
-    print(f"✓ Modelo de incursiones operativo: una motosierra en la reserva se clasifica como «{prueba['nivel_nombre'].iloc[0]}»")
+    print(f"[OK] Modelo de incursiones operativo: una motosierra en la reserva se clasifica como «{prueba['nivel_nombre'].iloc[0]}»")
     bd.asegurar()
     n = bd.leer("SELECT COUNT(*) n FROM detecciones")["n"].iloc[0]
-    print(f"✓ Base de datos lista ({n} detecciones registradas)")
+    print(f"[OK] Base de datos lista ({n} detecciones registradas)")
     return True
 
 
